@@ -1,0 +1,29 @@
+[
+  {
+    "Typ": "MOBIL",
+    "weight": 75,
+    "Notizen": [
+      null,
+      "Bevorzugte Rückrufnummer",
+      "Auch während der Mietdauer erreichbar"
+    ]
+  },
+  {
+    "Typ": "PRIVAT",
+    "weight": 15,
+    "Notizen": [
+      null,
+      "Nur abends erreichbar",
+      "Alternative Kontaktnummer"
+    ]
+  },
+  {
+    "Typ": "GESCHAEFTLICH",
+    "weight": 10,
+    "Notizen": [
+      null,
+      "Büro",
+      "Während der Geschäftszeiten erreichbar"
+    ]
+  }
+]

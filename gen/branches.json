@@ -1,0 +1,62 @@
+[
+  {
+    "Bezeichnung": "Wien Mitte",
+    "Strasse": "Test-Mietwagenstraße 1",
+    "Ort": "Wien",
+    "kennzeichenPraefix": "W"
+  },
+  {
+    "Bezeichnung": "Wien Nord",
+    "Strasse": "Test-Mietwagenstraße 2",
+    "Ort": "Wien",
+    "kennzeichenPraefix": "W"
+  },
+  {
+    "Bezeichnung": "Graz Zentrum",
+    "Strasse": "Test-Fuhrparkweg 3",
+    "Ort": "Graz",
+    "kennzeichenPraefix": "G"
+  },
+  {
+    "Bezeichnung": "Linz Hauptbahnhof",
+    "Strasse": "Test-Fuhrparkweg 4",
+    "Ort": "Linz",
+    "kennzeichenPraefix": "L"
+  },
+  {
+    "Bezeichnung": "Salzburg Zentrum",
+    "Strasse": "Test-Autoverleihweg 5",
+    "Ort": "Salzburg",
+    "kennzeichenPraefix": "S"
+  },
+  {
+    "Bezeichnung": "Innsbruck West",
+    "Strasse": "Test-Mobilitätsweg 6",
+    "Ort": "Innsbruck",
+    "kennzeichenPraefix": "I"
+  },
+  {
+    "Bezeichnung": "Klagenfurt Süd",
+    "Strasse": "Test-Autoverleihweg 7",
+    "Ort": "Klagenfurt",
+    "kennzeichenPraefix": "K"
+  },
+  {
+    "Bezeichnung": "St. Pölten Zentrum",
+    "Strasse": "Test-Mobilitätsweg 8",
+    "Ort": "St. Pölten",
+    "kennzeichenPraefix": "P"
+  },
+  {
+    "Bezeichnung": "Bregenz Zentrum",
+    "Strasse": "Test-Mietwagenstraße 9",
+    "Ort": "Bregenz",
+    "kennzeichenPraefix": "B"
+  },
+  {
+    "Bezeichnung": "Eisenstadt Zentrum",
+    "Strasse": "Test-Fuhrparkweg 10",
+    "Ort": "Eisenstadt",
+    "kennzeichenPraefix": "E"
+  }
+]
