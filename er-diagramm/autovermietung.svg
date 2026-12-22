@@ -194,7 +194,7 @@
 <!-- Schaden&#45;&#45;s_nr -->
 <g id="edge23" class="edge">
 <title>Schaden&#45;&#45;s_nr</title>
-<path fill="none" stroke="black" d="M141.46,-616.39C124.57,-626.95 105.69,-638.75 91.28,-647.75"/>
+<path fill="none" stroke="black" d="M141.46,-616.39C124.44,-627.03 105.41,-638.93 90.95,-647.96"/>
 </g>
 <!-- Schaden&#45;&#45;s_dat -->
 <g id="edge24" class="edge">
@@ -232,7 +232,7 @@
 <!-- wartet&#45;&#45;w_dat -->
 <g id="edge30" class="edge">
 <title>wartet&#45;&#45;w_dat</title>
-<path fill="none" stroke="black" d="M867.18,-421.69C880.12,-425.73 894.73,-430.3 907.85,-434.4"/>
+<path fill="none" stroke="black" d="M867.18,-421.69C883.94,-426.93 903.53,-433.05 919.02,-437.89"/>
 </g>
 <!-- beschaeftigt&#45;&#45;Mitarbeiter -->
 <g id="edge37" class="edge">
@@ -259,7 +259,7 @@
 <!-- mietet&#45;&#45;mi_preis -->
 <g id="edge29" class="edge">
 <title>mietet&#45;&#45;mi_preis</title>
-<path fill="none" stroke="black" d="M520.43,-211.01C501.74,-194.99 475.63,-172.62 458.83,-158.22"/>
+<path fill="none" stroke="black" d="M520.43,-211.01C500.92,-194.29 473.35,-170.66 456.7,-156.38"/>
 </g>
 <!-- isa&#45;&#45;Fahrzeug -->
 <g id="edge48" class="edge">
@@ -502,15 +502,15 @@
 <!-- s_nr -->
 <g id="node38" class="node">
 <title>s_nr</title>
-<ellipse fill="white" stroke="black" cx="67.85" cy="-662.4" rx="56.76" ry="15.56"/>
-<polyline fill="none" stroke="black" stroke-dasharray="5,2" points="33.47,-654.28 102.22,-654.28"/>
-<text xml:space="preserve" text-anchor="start" x="34.47" y="-658.28" font-family="Liberation Sans" font-size="12.00">SchadensNr</text>
+<ellipse fill="white" stroke="black" cx="67.85" cy="-662.4" rx="52.52" ry="15.56"/>
+<polyline fill="none" stroke="black" stroke-dasharray="5,2" points="36.47,-654.28 99.22,-654.28"/>
+<text xml:space="preserve" text-anchor="start" x="37.47" y="-658.28" font-family="Liberation Sans" font-size="12.00">SchadenNr</text>
 </g>
 <!-- s_dat -->
 <g id="node39" class="node">
 <title>s_dat</title>
-<ellipse fill="white" stroke="black" cx="183.05" cy="-684" rx="69.66" ry="14.15"/>
-<text xml:space="preserve" text-anchor="middle" x="183.05" y="-679.73" font-family="Liberation Sans" font-size="12.00">Schadensdatum</text>
+<ellipse fill="white" stroke="black" cx="183.05" cy="-684" rx="33.07" ry="14.15"/>
+<text xml:space="preserve" text-anchor="middle" x="183.05" y="-679.73" font-family="Liberation Sans" font-size="12.00">Datum</text>
 </g>
 <!-- s_beschr -->
 <g id="node40" class="node">
@@ -539,14 +539,14 @@
 <!-- mi_preis -->
 <g id="node44" class="node">
 <title>mi_preis</title>
-<ellipse fill="white" stroke="black" cx="442.25" cy="-144" rx="71.79" ry="14.15"/>
-<text xml:space="preserve" text-anchor="middle" x="442.25" y="-139.73" font-family="Liberation Sans" font-size="12.00">Gesamtmietpreis</text>
+<ellipse fill="white" stroke="black" cx="442.25" cy="-144" rx="27.77" ry="14.15"/>
+<text xml:space="preserve" text-anchor="middle" x="442.25" y="-139.73" font-family="Liberation Sans" font-size="12.00">Preis</text>
 </g>
 <!-- w_dat -->
 <g id="node45" class="node">
 <title>w_dat</title>
-<ellipse fill="white" stroke="black" cx="946.25" cy="-446.4" rx="67.54" ry="14.15"/>
-<text xml:space="preserve" text-anchor="middle" x="946.25" y="-442.13" font-family="Liberation Sans" font-size="12.00">Wartungsdatum</text>
+<ellipse fill="white" stroke="black" cx="946.25" cy="-446.4" rx="33.07" ry="14.15"/>
+<text xml:space="preserve" text-anchor="middle" x="946.25" y="-442.13" font-family="Liberation Sans" font-size="12.00">Datum</text>
 </g>
 <!-- note_leitet -->
 <g id="node46" class="node">
