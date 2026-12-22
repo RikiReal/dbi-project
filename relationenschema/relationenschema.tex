@@ -1,0 +1,105 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{graphicx}
+\graphicspath{{./}{../er-diagramm/}}
+\usepackage{pdflscape}
+\setlength{\parindent}{0pt}
+
+% Notation: Primärschlüssel unterstrichen, Fremdschlüssel kursiv
+\newcommand{\pk}[1]{\underline{#1}}
+\newcommand{\fk}[1]{\textit{#1}}
+\newcommand{\pkfk}[1]{\underline{\textit{#1}}}
+\newcommand{\fkref}[2]{#1 $\diamond$ #2}
+
+% Ein Relationenschema mit PK/FK-Zeilen
+\newenvironment{relation}[1]
+  {\par\medskip\noindent\begin{minipage}{\linewidth}#1\par\begin{tabular}[t]{@{\hspace{1.5em}}l@{\hspace{0.6em}}l}}
+  {\end{tabular}\end{minipage}\par\medskip}
+
+\begin{document}
+
+% ---------------------------------------------------------------
+\newgeometry{margin=1cm}
+\begin{landscape}
+\thispagestyle{empty}
+\section*{Autovermietung -- ER-Diagramm (überarbeitet)}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.9\textheight,keepaspectratio]{autovermietung}
+\end{center}
+\end{landscape}
+\restoregeometry
+\setcounter{page}{1}
+
+% ---------------------------------------------------------------
+\section*{Relationales DB-Schema}
+
+\textbf{Notation:} Primärschlüssel sind \pk{unterstrichen}, Fremdschlüssel \fk{kursiv}.
+Ein zusammengesetzter Schlüssel steht in geschweiften Klammern, z.\,B.\ \{A, B\};
+mehrere Schlüsselkandidaten werden mit „oder“ getrennt.
+
+\subsection*{Filialen und Mitarbeiter}
+
+\begin{relation}{Filiale(\pk{FilialNr}, Bezeichnung, Strasse, Ort, \fk{LeiterPersonalNr})}
+\textbf{Primary Key:} & FilialNr \quad oder \quad LeiterPersonalNr \\
+\textbf{Foreign Key:} & \fkref{LeiterPersonalNr}{Mitarbeiter.PersonalNr}
+\end{relation}
+
+\begin{relation}{Mitarbeiter(\pk{PersonalNr}, Vorname, Nachname, Gehalt, \fk{FilialNr}, \fk{VorgesetzterPersonalNr})}
+\textbf{Primary Key:} & PersonalNr \\
+\textbf{Foreign Key:} & \fkref{FilialNr}{Filiale.FilialNr} \\
+                      & \fkref{VorgesetzterPersonalNr}{Mitarbeiter.PersonalNr}
+\end{relation}
+
+\subsection*{Fahrzeuge}
+
+\begin{relation}{Fahrzeug(\pk{FahrgestellNr}, Kennzeichen, Marke, Modell, Baujahr, \fk{FilialNr})}
+\textbf{Primary Key:} & FahrgestellNr \quad oder \quad Kennzeichen \\
+\textbf{Foreign Key:} & \fkref{FilialNr}{Filiale.FilialNr}
+\end{relation}
+
+\begin{relation}{PKW(\pkfk{FahrgestellNr}, Sitzplaetze, Tueranzahl)}
+\textbf{Primary Key:} & FahrgestellNr \\
+\textbf{Foreign Key:} & \fkref{FahrgestellNr}{Fahrzeug.FahrgestellNr}
+\end{relation}
+
+\begin{relation}{Transporter(\pkfk{FahrgestellNr}, Ladevolumen, Nutzlast)}
+\textbf{Primary Key:} & FahrgestellNr \\
+\textbf{Foreign Key:} & \fkref{FahrgestellNr}{Fahrzeug.FahrgestellNr}
+\end{relation}
+
+\begin{relation}{Schaden(\pkfk{FahrgestellNr}, \pk{SchadenNr}, Datum, Beschreibung, Kosten)}
+\textbf{Primary Key:} & \{FahrgestellNr, SchadenNr\} \\
+\textbf{Foreign Key:} & \fkref{FahrgestellNr}{Fahrzeug.FahrgestellNr}
+\end{relation}
+
+\subsection*{Kunden}
+
+\begin{relation}{Kunde(\pk{KundenNr}, Name, Geburtsdatum, FuehrerscheinNr)}
+\textbf{Primary Key:} & KundenNr \quad oder \quad FuehrerscheinNr \\
+\textbf{Foreign Key:} & --
+\end{relation}
+
+\begin{relation}{Kunde\_Telefonnummer(\pkfk{KundenNr}, \pk{Telefonnummer})}
+\textbf{Primary Key:} & \{KundenNr, Telefonnummer\} \\
+\textbf{Foreign Key:} & \fkref{KundenNr}{Kunde.KundenNr}
+\end{relation}
+
+\subsection*{Beziehungen mit eigener Relation}
+
+\begin{relation}{Miete(\pkfk{KundenNr}, \pkfk{FahrgestellNr}, \fk{PersonalNr}, Mietbeginn, Mietende, Preis)}
+\textbf{Primary Key:} & \{KundenNr, FahrgestellNr\} \\
+\textbf{Foreign Key:} & \fkref{KundenNr}{Kunde.KundenNr} \\
+                      & \fkref{FahrgestellNr}{Fahrzeug.FahrgestellNr} \\
+                      & \fkref{PersonalNr}{Mitarbeiter.PersonalNr}
+\end{relation}
+
+\begin{relation}{Wartung(\pkfk{PersonalNr}, \pkfk{FahrgestellNr}, Datum)}
+\textbf{Primary Key:} & \{PersonalNr, FahrgestellNr\} \\
+\textbf{Foreign Key:} & \fkref{PersonalNr}{Mitarbeiter.PersonalNr} \\
+                      & \fkref{FahrgestellNr}{Fahrzeug.FahrgestellNr}
+\end{relation}
+
+\end{document}
