@@ -86,24 +86,12 @@ CREATE TABLE Kunde (
 );
 
 CREATE TABLE Kunde_Telefonnummer (
-    KundenNr        INTEGER       NOT NULL,
-    Telefonnummer   VARCHAR(30)   NOT NULL,
-    Laendervorwahl  VARCHAR(8)    NOT NULL,
-    Typ             VARCHAR(20)   NOT NULL,
-    IstHauptnummer  CHAR(1)       NOT NULL,
-    IstVerifiziert  CHAR(1)       NOT NULL,
-    ErstelltAm      DATE          NOT NULL,
-    Notiz           VARCHAR(200),
+    KundenNr       INTEGER      NOT NULL,
+    Telefonnummer  VARCHAR(30)  NOT NULL,
     CONSTRAINT PK_Kunde_Telefonnummer PRIMARY KEY (KundenNr, Telefonnummer),
     CONSTRAINT FK_Kunde_Tel_Kunde FOREIGN KEY (KundenNr)
         REFERENCES Kunde (KundenNr)
-        ON DELETE NO ACTION,
-    CONSTRAINT CHK_Kunde_Tel_Typ
-        CHECK (Typ IN ('MOBIL', 'PRIVAT', 'GESCHAEFTLICH')),
-    CONSTRAINT CHK_Kunde_Tel_Haupt
-        CHECK (IstHauptnummer IN ('J', 'N')),
-    CONSTRAINT CHK_Kunde_Tel_Verifiziert
-        CHECK (IstVerifiziert IN ('J', 'N'))
+        ON DELETE NO ACTION
 );
 
 -- 6. Schwache Entitaet Schaden (zusammengesetzter PK aus FahrgestellNr + SchadenNr)
@@ -116,7 +104,7 @@ CREATE TABLE Schaden (
     CONSTRAINT PK_Schaden PRIMARY KEY (FahrgestellNr, SchadenNr),
     CONSTRAINT FK_Schaden_Fahrzeug FOREIGN KEY (FahrgestellNr)
         REFERENCES Fahrzeug (FahrgestellNr)
-        ON DELETE NO ACTION,
+        ON DELETE CASCADE,
     CONSTRAINT CHK_Schaden_Kosten CHECK (Kosten >= 0)
 );
 
@@ -135,14 +123,13 @@ CREATE TABLE Wartung (
 
 -- 8. Ternaere Beziehung mietet mit Surrogatschluessel MieteID
 CREATE TABLE Miete (
-    MieteID        INTEGER         NOT NULL,
     KundenNr       INTEGER         NOT NULL,
     FahrgestellNr  VARCHAR(30)     NOT NULL,
     PersonalNr     INTEGER         NOT NULL,
     Mietbeginn     DATE            NOT NULL,
     Mietende       DATE            NULL,
     Preis          DECIMAL(10, 2)  NOT NULL,
-    CONSTRAINT PK_Miete PRIMARY KEY (MieteID),
+    CONSTRAINT PK_Miete PRIMARY KEY (KundenNr, FahrgestellNr),
     CONSTRAINT FK_Miete_Kunde FOREIGN KEY (KundenNr)
         REFERENCES Kunde (KundenNr),
     CONSTRAINT FK_Miete_Fahrzeug FOREIGN KEY (FahrgestellNr)
