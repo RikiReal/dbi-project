@@ -1,0 +1,302 @@
+[
+  {
+    "Marke": "Volkswagen",
+    "Modell": "Polo",
+    "typ": "PKW",
+    "baujahrMin": 2018,
+    "baujahrMax": 2025,
+    "tagessatz": 42,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Volkswagen",
+    "Modell": "Golf",
+    "typ": "PKW",
+    "baujahrMin": 2018,
+    "baujahrMax": 2025,
+    "tagessatz": 55,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Volkswagen",
+    "Modell": "Passat Variant",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 75,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Škoda",
+    "Modell": "Fabia",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 42,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Škoda",
+    "Modell": "Octavia Combi",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 65,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Škoda",
+    "Modell": "Kodiaq",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 88,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "SEAT",
+    "Modell": "Ibiza",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 42,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "SEAT",
+    "Modell": "Leon",
+    "typ": "PKW",
+    "baujahrMin": 2020,
+    "baujahrMax": 2025,
+    "tagessatz": 55,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Toyota",
+    "Modell": "Yaris",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 44,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Toyota",
+    "Modell": "Corolla Touring Sports",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 65,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Hyundai",
+    "Modell": "i20",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 40,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Hyundai",
+    "Modell": "Tucson",
+    "typ": "PKW",
+    "baujahrMin": 2020,
+    "baujahrMax": 2025,
+    "tagessatz": 78,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Kia",
+    "Modell": "Ceed",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 49,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Kia",
+    "Modell": "Sportage",
+    "typ": "PKW",
+    "baujahrMin": 2020,
+    "baujahrMax": 2025,
+    "tagessatz": 78,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Renault",
+    "Modell": "Clio",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 42,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Dacia",
+    "Modell": "Duster",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 58,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "BMW",
+    "Modell": "320d Touring",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 110,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Mercedes-Benz",
+    "Modell": "C 220 d T-Modell",
+    "typ": "PKW",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 115,
+    "Sitzplaetze": 5,
+    "Tueranzahl": 5
+  },
+  {
+    "Marke": "Volkswagen",
+    "Modell": "Caddy Cargo",
+    "typ": "Transporter",
+    "baujahrMin": 2021,
+    "baujahrMax": 2025,
+    "tagessatz": 75,
+    "Nutzlast": 650,
+    "Ladevolumen": 3.1
+  },
+  {
+    "Marke": "Volkswagen",
+    "Modell": "Transporter",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 110,
+    "Nutzlast": 1000,
+    "Ladevolumen": 5.8
+  },
+  {
+    "Marke": "Mercedes-Benz",
+    "Modell": "Vito",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 110,
+    "Nutzlast": 950,
+    "Ladevolumen": 6
+  },
+  {
+    "Marke": "Mercedes-Benz",
+    "Modell": "Sprinter",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 145,
+    "Nutzlast": 1200,
+    "Ladevolumen": 10.5
+  },
+  {
+    "Marke": "Ford",
+    "Modell": "Transit Custom",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 105,
+    "Nutzlast": 1000,
+    "Ladevolumen": 6
+  },
+  {
+    "Marke": "Ford",
+    "Modell": "Transit",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 145,
+    "Nutzlast": 1300,
+    "Ladevolumen": 11
+  },
+  {
+    "Marke": "Renault",
+    "Modell": "Trafic",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 95,
+    "Nutzlast": 1050,
+    "Ladevolumen": 5.8
+  },
+  {
+    "Marke": "Renault",
+    "Modell": "Master",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 140,
+    "Nutzlast": 1300,
+    "Ladevolumen": 10.8
+  },
+  {
+    "Marke": "Fiat",
+    "Modell": "Ducato",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 140,
+    "Nutzlast": 1350,
+    "Ladevolumen": 11.5
+  },
+  {
+    "Marke": "Peugeot",
+    "Modell": "Expert",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 95,
+    "Nutzlast": 1000,
+    "Ladevolumen": 5.3
+  },
+  {
+    "Marke": "Citroën",
+    "Modell": "Berlingo",
+    "typ": "Transporter",
+    "baujahrMin": 2019,
+    "baujahrMax": 2025,
+    "tagessatz": 72,
+    "Nutzlast": 650,
+    "Ladevolumen": 3.3
+  },
+  {
+    "Marke": "Opel",
+    "Modell": "Movano",
+    "typ": "Transporter",
+    "baujahrMin": 2020,
+    "baujahrMax": 2025,
+    "tagessatz": 135,
+    "Nutzlast": 1250,
+    "Ladevolumen": 11
+  }
+]

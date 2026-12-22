@@ -1,0 +1,112 @@
+[
+  {
+    "Beschreibung": "Kratzer an der vorderen Stoßstange",
+    "kostenMin": 80,
+    "kostenMax": 280
+  },
+  {
+    "Beschreibung": "Kratzer an der hinteren Stoßstange",
+    "kostenMin": 90,
+    "kostenMax": 320
+  },
+  {
+    "Beschreibung": "Delle in der Fahrertür",
+    "kostenMin": 130,
+    "kostenMax": 550
+  },
+  {
+    "Beschreibung": "Delle in der Beifahrertür",
+    "kostenMin": 130,
+    "kostenMax": 550
+  },
+  {
+    "Beschreibung": "Felge vorne rechts beschädigt",
+    "kostenMin": 80,
+    "kostenMax": 350
+  },
+  {
+    "Beschreibung": "Seitenspiegel beschädigt",
+    "kostenMin": 100,
+    "kostenMax": 450
+  },
+  {
+    "Beschreibung": "Steinschlag in der Windschutzscheibe",
+    "kostenMin": 70,
+    "kostenMax": 190
+  },
+  {
+    "Beschreibung": "Riss in der Windschutzscheibe",
+    "kostenMin": 350,
+    "kostenMax": 1100
+  },
+  {
+    "Beschreibung": "Rücklicht beschädigt",
+    "kostenMin": 100,
+    "kostenMax": 380
+  },
+  {
+    "Beschreibung": "Scheinwerfer beschädigt",
+    "kostenMin": 180,
+    "kostenMax": 850
+  },
+  {
+    "Beschreibung": "Reifen durch Nagel beschädigt",
+    "kostenMin": 50,
+    "kostenMax": 200
+  },
+  {
+    "Beschreibung": "Reifenflanke beschädigt",
+    "kostenMin": 90,
+    "kostenMax": 300
+  },
+  {
+    "Beschreibung": "Lackschaden am Kotflügel",
+    "kostenMin": 120,
+    "kostenMax": 600
+  },
+  {
+    "Beschreibung": "Kratzer am Heckdeckel",
+    "kostenMin": 100,
+    "kostenMax": 380
+  },
+  {
+    "Beschreibung": "Innenraum stark verschmutzt",
+    "kostenMin": 50,
+    "kostenMax": 180
+  },
+  {
+    "Beschreibung": "Sitzpolster beschädigt",
+    "kostenMin": 130,
+    "kostenMax": 550
+  },
+  {
+    "Beschreibung": "Laderaumboden beschädigt",
+    "kostenMin": 150,
+    "kostenMax": 700
+  },
+  {
+    "Beschreibung": "Schiebetür schwergängig",
+    "kostenMin": 150,
+    "kostenMax": 800
+  },
+  {
+    "Beschreibung": "Kennzeichenhalter gebrochen",
+    "kostenMin": 15,
+    "kostenMax": 60
+  },
+  {
+    "Beschreibung": "Kleine Delle am Dach",
+    "kostenMin": 150,
+    "kostenMax": 750
+  },
+  {
+    "Beschreibung": "Türgriff beschädigt",
+    "kostenMin": 80,
+    "kostenMax": 250
+  },
+  {
+    "Beschreibung": "Kratzer an der Ladekante",
+    "kostenMin": 70,
+    "kostenMax": 300
+  }
+]
