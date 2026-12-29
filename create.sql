@@ -121,7 +121,7 @@ CREATE TABLE Wartung (
         ON DELETE NO ACTION
 );
 
--- 8. Ternaere Beziehung mietet mit Surrogatschluessel MieteID
+-- 8. Ternaere Beziehung mietet
 CREATE TABLE Miete (
     KundenNr       INTEGER         NOT NULL,
     FahrgestellNr  VARCHAR(30)     NOT NULL,
